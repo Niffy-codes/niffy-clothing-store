@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="NIFFY Oversized Drop-Shoulder Tee">
+  <defs>
+    <linearGradient id="teeOxblood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#642630" />
+      <stop offset="55%" stop-color="#531d26" />
+      <stop offset="100%" stop-color="#3e141b" />
+    </linearGradient>
+    <linearGradient id="boxyShade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)" />
+      <stop offset="50%" stop-color="rgba(255,255,255,0.09)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.16)" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#220a0e" flood-opacity="0.16" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#f4f4f2" />
+  <g filter="url(#softShadow)">
+    <!-- Boxy Drop-Shoulder Silhouette (wider torso + longer dropped sleeves) -->
+    <path d="M238 112 Q300 132 362 112 L428 130 L516 238 L452 282 L416 238 L416 492 L184 492 L184 238 L148 282 L84 238 L172 130 Z" fill="url(#teeOxblood)" />
+    <path d="M238 112 Q300 132 362 112 L428 130 L416 492 L184 492 L172 130 Z" fill="url(#boxyShade)" />
+    <!-- Dropped Shoulder Seams -->
+    <line x1="176" y1="138" x2="184" y2="238" stroke="rgba(0,0,0,0.22)" stroke-width="2" />
+    <line x1="424" y1="138" x2="416" y2="238" stroke="rgba(0,0,0,0.22)" stroke-width="2" />
+    <!-- Thick Ribbed Mock Collar -->
+    <path d="M238 112 Q300 144 362 112 Q300 124 238 112 Z" fill="#2b0d12" />
+    <path d="M236 112 Q300 150 364 112" fill="none" stroke="#75313c" stroke-width="11" stroke-linecap="round" />
+    <path d="M238 112 Q300 146 362 112" fill="none" stroke="#471820" stroke-width="4" stroke-linecap="round" />
+    <!-- Woven Neck Label -->
+    <rect x="282" y="124" width="36" height="12" rx="2" fill="#f0ede8" />
+    <text x="300" y="133" text-anchor="middle" font-family="sans-serif" font-size="6.5" font-weight="700" letter-spacing="1.6" fill="#181818">NIFFY</text>
+    <!-- Hem & Sleeve Stitching -->
+    <line x1="186" y1="478" x2="414" y2="478" stroke="rgba(255,255,255,0.11)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <line x1="92" y1="232" x2="152" y2="274" stroke="rgba(255,255,255,0.11)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <line x1="508" y1="232" x2="448" y2="274" stroke="rgba(255,255,255,0.11)" stroke-width="1.5" stroke-dasharray="4 3" />
+  </g>
+</svg>

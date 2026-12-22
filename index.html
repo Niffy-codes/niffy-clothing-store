@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIFFY — Wear Your Way.</title>
+  <meta
+    name="description"
+    content="NIFFY mixed-clothing studio essentials. Regular-fit tees, oversized tees, graphic tees, knit polos, heavyweight hoodies, tailored trousers, and shorts."
+  />
+
+  <!-- Google Fonts: Space Grotesk for bold wordmark/headings, Plus Jakarta Sans for clean UI copy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preload" as="image" href="assets/images/hero-graphic-tee.webp" fetchpriority="high" />
+  </head>
+<body>
+  <!-- =========================================================
+       HEADER & NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Original NIFFY Typographic Wordmark + Slogan -->
+      <a href="#top" class="brand-logo" aria-label="NIFFY Home">
+        <span class="brand-wordmark">NIFFY</span>
+        <span class="brand-slogan">WEAR YOUR WAY.</span>
+      </a>
+
+      <!-- Primary Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link active" data-category="all">Home</a>
+        <a href="#catalog" class="nav-link" data-category="regular-fit">Regular Fit</a>
+        <a href="#catalog" class="nav-link" data-category="oversized">Oversized</a>
+        <a href="#catalog" class="nav-link" data-category="graphic">Graphic Tees</a>
+        <a href="#catalog" class="nav-link" data-category="polo">Polo</a>
+        <a href="#catalog" class="nav-link" data-category="hoodies">Hoodies</a>
+        <a href="#catalog" class="nav-link" data-category="bottoms">Bottoms</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <!-- Right Utility Actions (Search, Bag, Account, Mobile Menu) -->
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="open-search-btn"
+          aria-label="Search products"
+          title="Search"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn cart-btn"
+          id="open-cart-btn"
+          aria-label="Open shopping bag"
+          title="Shopping Bag"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="open-mobile-menu-btn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (placed outside sticky backdrop-filter header so fixed inset:0 fills viewport) -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-header">
+      <span class="brand-wordmark">NIFFY</span>
+      <button type="button" class="icon-btn" id="close-mobile-menu-btn" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#top" class="mobile-link" data-category="all">Home</a>
+      <a href="#catalog" class="mobile-link" data-category="regular-fit">Regular Fit</a>
+      <a href="#catalog" class="mobile-link" data-category="oversized">Oversized</a>
+      <a href="#catalog" class="mobile-link" data-category="graphic">Graphic Tees</a>
+      <a href="#catalog" class="mobile-link" data-category="polo">Polo</a>
+      <a href="#catalog" class="mobile-link" data-category="hoodies">Hoodies</a>
+      <a href="#catalog" class="mobile-link" data-category="bottoms">Bottoms</a>
+      <a href="#about" class="mobile-link">About NIFFY</a>
+    </nav>
+    <p class="mobile-nav-slogan">WEAR YOUR WAY.</p>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         HERO PROMOTIONAL BANNER (CAROUSEL)
+         ========================================================= -->
+    <section class="hero-section">
+      <div class="container">
+        <div
+          class="hero-banner"
+          id="hero-banner"
+          tabindex="0"
+          aria-roledescription="carousel"
+          aria-label="Featured NIFFY products"
+        >
+          <div class="hero-corner-brand" aria-hidden="true">
+            <span class="brand-wordmark">NIFFY</span>
+            <span class="corner-sub">EST. 2026</span>
+          </div>
+
+          <div class="hero-track" id="hero-track">
+            <!-- Initial slide rendered in HTML for instant paint; js/app.js hydrates the full swipeable track -->
+            <article class="hero-slide" data-slide-index="0">
+              <div class="hero-bg-word" aria-hidden="true">NEW ARRIVAL</div>
+
+              <div class="hero-top-row">
+                <div class="hero-copy">
+                  <span class="hero-eyebrow">DROP 01 — STUDIO COLLECTION</span>
+                  <h1 class="hero-title">
+                    Elevate Your Form.<br />
+                    Wear Your Way.
+                  </h1>
+                </div>
+              </div>
+
+              <div class="hero-media">
+                <img
+                  src="assets/images/hero-graphic-tee.webp"
+                  alt="NIFFY Mono-Axis Oversized Graphic Tee"
+                  class="hero-image"
+                  width="800"
+                  height="800"
+                  fetchpriority="high"
+                  decoding="async"
+                  onerror="this.onerror=null;if(this.src.endsWith('.webp'))this.src=this.src.slice(0,-5)+'.jpg'"
+                  draggable="false"
+                />
+              </div>
+
+              <div class="hero-bottom-row">
+                <div class="hero-price-meta">
+                  <span class="hero-status">Available Now</span>
+                  <span class="hero-product-name">Mono-Axis Graphic Tee</span>
+                  <span class="hero-price">$42.00</span>
+                </div>
+
+                <a href="#catalog" class="hero-cta" data-filter="graphic" draggable="false">
+                  <span>Shop Now</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Carousel Pill Indicators -->
+        <div class="hero-dots" role="tablist" aria-label="Featured Drops">
+          <button type="button" class="hero-dot active" data-slide="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+          <button type="button" class="hero-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+          <button type="button" class="hero-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CATEGORY SHOWCASE CARDS
+         ========================================================= -->
+    <section class="categories-section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CURATED SILHOUETTES</span>
+            <h2 class="section-title" id="categories-heading">Shop by Category</h2>
+          </div>
+          <a href="#catalog" class="section-link" id="view-all-categories">View All Pieces ↗</a>
+        </div>
+
+        <div class="categories-grid" id="categories-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PRODUCT CATALOG GRID
+         ========================================================= -->
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="section-eyebrow">MIXED-STYLE ESSENTIALS</span>
+            <h2 class="section-title" id="catalog-heading">All Collection</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <span class="results-count" id="results-count">10 items</span>
+            <label for="sort-select" class="sr-only">Sort products</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter clothing by category">
+          <button type="button" class="filter-pill active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="regular-fit">Regular Fit</button>
+          <button type="button" class="filter-pill" data-filter="oversized">Oversized</button>
+          <button type="button" class="filter-pill" data-filter="graphic">Graphic Tees</button>
+          <button type="button" class="filter-pill" data-filter="polo">Polo</button>
+          <button type="button" class="filter-pill" data-filter="hoodies">Hoodies</button>
+          <button type="button" class="filter-pill" data-filter="trousers">Trousers</button>
+          <button type="button" class="filter-pill" data-filter="shorts">Shorts</button>
+          <button type="button" class="filter-pill" data-filter="casual">Casual Layers</button>
+        </div>
+
+        <!-- Responsive Product Grid -->
+        <div class="product-grid" id="product-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 4: BRAND STORY ("WEAR YOUR WAY.")
+         ========================================================= -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-intro">
+            <span class="section-eyebrow">THE NIFFY PHILOSOPHY</span>
+            <h2 class="about-title" id="about-heading">WEAR YOUR WAY.</h2>
+            <p class="about-copy">
+              NIFFY builds versatile daily uniforms across fits and weights—pairing crisp
+              regular-fit essentials with relaxed drop-shoulder tees, knit polos, heavyweight
+              fleece, and tailored bottoms so every piece moves seamlessly across your week.
+            </p>
+            <a href="#catalog" class="about-cta" id="about-explore-btn">
+              Explore Collection ↗
+            </a>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <h3 class="pillar-title">Considered Fabric Weights</h3>
+              <p class="pillar-text">From 220 GSM compact jersey tees to 480 GSM loopback cotton hoodies.</p>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <h3 class="pillar-title">Mixed Silhouettes</h3>
+              <p class="pillar-text">Regular, boxy oversized, and relaxed tailored cuts built to mix effortlessly.</p>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">03</span>
+              <h3 class="pillar-title">Pre-Washed Finish</h3>
+              <p class="pillar-text">Enzyme-washed cotton for soft handfeel and minimal shrinkage from day one.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       STAGE 4: SITE FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-logo" aria-label="Back to top">
+            <span class="brand-wordmark">NIFFY</span>
+            <span class="brand-slogan">WEAR YOUR WAY.</span>
+          </a>
+          <p class="footer-desc">
+            Contemporary mixed-style apparel designed around clean proportions, neutral palettes,
+            and effortless everyday comfort.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Shop</h3>
+          <ul>
+            <li><a href="#catalog" class="footer-filter-link" data-category="regular-fit">Regular Fit</a></li>
+            <li><a href="#catalog" class="footer-filter-link" data-category="oversized">Oversized</a></li>
+            <li><a href="#catalog" class="footer-filter-link" data-category="graphic">Graphic Tees</a></li>
+            <li><a href="#catalog" class="footer-filter-link" data-category="polo">Polo Shirts</a></li>
+            <li><a href="#catalog" class="footer-filter-link" data-category="hoodies">Hoodies</a></li>
+            <li><a href="#catalog" class="footer-filter-link" data-category="bottoms">Trousers &amp; Shorts</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Brand</h3>
+          <ul>
+            <li><a href="#about">Our Philosophy</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#catalog">New Arrivals</a></li>
+            <li><a href="#top">Back to Top</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter-col">
+          <h3 class="footer-heading">Stay Updated</h3>
+          <p class="footer-news-copy">Get early access to seasonal drops and restocks.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              class="newsletter-input"
+              placeholder="you@example.com"
+              required
+            />
+            <button type="submit" class="newsletter-btn">Join</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" hidden></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NIFFY. All rights reserved.</span>
+        <span>WEAR YOUR WAY. · Frontend Showcase (USD)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       STAGE 3: PRODUCT QUICK-VIEW MODAL
+       ========================================================= -->
+  <div class="overlay-backdrop" id="modal-backdrop" aria-hidden="true"></div>
+
+  <div
+    class="product-modal"
+    id="product-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-title"
+    aria-hidden="true"
+  >
+    <button type="button" class="icon-btn modal-close-btn" id="close-modal-btn" aria-label="Close product details">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+
+    <div class="modal-layout">
+      <div class="modal-media">
+        <img src="" alt="" id="modal-image" width="800" height="800" decoding="async" onerror="this.onerror=null;if(this.src.endsWith('.webp'))this.src=this.src.slice(0,-5)+'.jpg'" />
+      </div>
+
+      <div class="modal-body">
+        <span class="modal-eyebrow" id="modal-category"></span>
+        <h2 class="modal-title" id="modal-product-title"></h2>
+        <div class="modal-price-row">
+          <span class="modal-price" id="modal-price"></span>
+          <span class="modal-fit-badge" id="modal-fit"></span>
+        </div>
+
+        <p class="modal-description" id="modal-description"></p>
+        <p class="modal-fabric" id="modal-fabric"></p>
+
+        <!-- Color Selector -->
+        <div class="modal-option-group">
+          <span class="option-label">Color: <strong id="modal-selected-color"></strong></span>
+          <div class="modal-color-options" id="modal-color-options"></div>
+        </div>
+
+        <!-- Size Selector -->
+        <div class="modal-option-group">
+          <span class="option-label">Size</span>
+          <div class="modal-size-options" id="modal-size-options"></div>
+        </div>
+
+        <button type="button" class="primary-btn modal-add-btn" id="modal-add-to-bag-btn">
+          Add to Bag
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STAGE 3: SLIDE-OVER SHOPPING BAG DRAWER
+       ========================================================= -->
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Shopping Bag"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <div>
+        <h2 class="cart-title">Your Bag</h2>
+        <p class="cart-subtitle" id="cart-shipping-note"></p>
+      </div>
+      <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Close shopping bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="order-success-banner" id="order-success-banner" role="status" aria-live="polite" hidden>
+      <strong class="order-success-title" id="order-success-title">Order placed</strong>
+      <p class="order-success-text" id="order-success-text">
+        Thank you for your order. We have received your details and will reach out to confirm.
+      </p>
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+      <p class="cart-tax-note">Enter your details to place an order or pay with card (test).</p>
+
+      <form class="checkout-form" id="checkout-form" novalidate>
+        <div class="checkout-row">
+          <div class="checkout-field">
+            <label for="checkout-name" class="checkout-label">Customer Name</label>
+            <input
+              type="text"
+              id="checkout-name"
+              name="customer_name"
+              class="checkout-input"
+              placeholder="Your full name"
+              autocomplete="name"
+              maxlength="120"
+              required
+            />
+          </div>
+
+          <div class="checkout-field">
+            <label for="checkout-phone" class="checkout-label">Phone Number</label>
+            <input
+              type="tel"
+              id="checkout-phone"
+              name="phone"
+              class="checkout-input"
+              placeholder="e.g. +1 555 123 4567"
+              autocomplete="tel"
+              maxlength="40"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="checkout-field">
+          <label for="checkout-email" class="checkout-label">Email Address</label>
+          <input
+            type="email"
+            id="checkout-email"
+            name="customer_email"
+            class="checkout-input"
+            placeholder="you@example.com"
+            autocomplete="email"
+            maxlength="160"
+            required
+          />
+        </div>
+
+        <p class="checkout-feedback" id="checkout-feedback" role="alert" aria-live="polite" hidden></p>
+
+        <div class="checkout-actions">
+          <button type="submit" class="place-order-btn" id="place-order-btn" disabled>
+            Place Order
+          </button>
+          <button type="button" class="pay-card-btn" id="pay-card-btn" disabled>
+            Pay with Card (Test)
+          </button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       STAGE 3: LIVE SEARCH OVERLAY
+       ========================================================= -->
+  <div
+    class="search-overlay"
+    id="search-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Search NIFFY catalog"
+    aria-hidden="true"
+  >
+    <div class="container search-inner">
+      <div class="search-input-row">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="20" y1="20" x2="16.65" y2="16.65" />
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search hoodies, polo shirts, oversized tees, trousers..."
+          autocomplete="off"
+        />
+        <button type="button" class="icon-btn" id="close-search-btn" aria-label="Close search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-message"></span>
+    <button type="button" class="toast-action" id="toast-view-bag">View Bag</button>
+  </div>
+
+  <script src="https://js.paystack.co/v2/inline.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

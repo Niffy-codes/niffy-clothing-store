@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="NIFFY Heavyweight Olive Sweat Shorts">
+  <defs>
+    <linearGradient id="oliveFabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d7362" />
+      <stop offset="55%" stop-color="#5a6050" />
+      <stop offset="100%" stop-color="#484d40" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1b1d17" flood-opacity="0.15" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#f4f4f2" />
+  <g filter="url(#softShadow)">
+    <!-- Shorts Legs & Waistband -->
+    <path d="M174 134 L426 134 L458 438 L322 448 L300 318 L278 448 L142 438 Z" fill="url(#oliveFabric)" />
+    <!-- Elasticated Waistband -->
+    <rect x="174" y="134" width="252" height="44" rx="4" fill="#525849" />
+    <line x1="176" y1="150" x2="424" y2="150" stroke="rgba(0,0,0,0.18)" stroke-width="1.5" />
+    <line x1="176" y1="164" x2="424" y2="164" stroke="rgba(0,0,0,0.18)" stroke-width="1.5" />
+    <!-- Cream Cotton Drawstrings -->
+    <circle cx="288" cy="166" r="4" fill="#2c2f27" />
+    <circle cx="312" cy="166" r="4" fill="#2c2f27" />
+    <path d="M288 166 Q278 214 274 248" fill="none" stroke="#eceae2" stroke-width="5" stroke-linecap="round" />
+    <path d="M312 166 Q322 214 328 244" fill="none" stroke="#eceae2" stroke-width="5" stroke-linecap="round" />
+    <!-- Side Pocket Slants & Fly Stitch -->
+    <path d="M178 190 Q198 232 192 276" fill="none" stroke="rgba(0,0,0,0.22)" stroke-width="2" />
+    <path d="M422 190 Q402 232 408 276" fill="none" stroke="rgba(0,0,0,0.22)" stroke-width="2" />
+    <line x1="300" y1="178" x2="300" y2="296" stroke="rgba(0,0,0,0.16)" stroke-width="2" />
+    <!-- Leg Hem Stitching -->
+    <line x1="145" y1="424" x2="278" y2="434" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <line x1="322" y1="434" x2="455" y2="424" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" stroke-dasharray="4 3" />
+  </g>
+</svg>

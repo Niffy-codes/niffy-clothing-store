@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="NIFFY Stone Twill Zip Overshirt">
+  <defs>
+    <linearGradient id="stoneTwill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6cfc4" />
+      <stop offset="55%" stop-color="#c4bcaf" />
+      <stop offset="100%" stop-color="#b2a99b" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#28231c" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#f4f4f2" />
+  <g filter="url(#softShadow)">
+    <!-- Boxy Overshirt Jacket Silhouette with Long Sleeves -->
+    <path d="M244 108 L356 108 L414 130 L496 422 L442 434 L394 236 L394 484 L206 484 L206 236 L158 434 L104 422 L186 130 Z" fill="url(#stoneTwill)" />
+    <!-- Collar Flaps -->
+    <path d="M244 108 L300 144 L260 156 L228 124 Z" fill="#bab2a4" stroke="rgba(0,0,0,0.09)" stroke-width="1.5" />
+    <path d="M356 108 L300 144 L340 156 L372 124 Z" fill="#bab2a4" stroke="rgba(0,0,0,0.09)" stroke-width="1.5" />
+    <!-- Center Metal Zipper Line -->
+    <line x1="300" y1="142" x2="300" y2="484" stroke="#6f6a62" stroke-width="3" />
+    <rect x="295" y="150" width="10" height="16" rx="2" fill="#4f4c46" />
+    <!-- Chest Patch Pockets -->
+    <rect x="224" y="210" width="54" height="64" rx="3" fill="rgba(0,0,0,0.04)" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" />
+    <rect x="322" y="210" width="54" height="64" rx="3" fill="rgba(0,0,0,0.04)" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" />
+    <!-- Sleeve Cuffs & Hem -->
+    <line x1="108" y1="404" x2="162" y2="416" stroke="rgba(0,0,0,0.14)" stroke-width="2" />
+    <line x1="492" y1="404" x2="438" y2="416" stroke="rgba(0,0,0,0.14)" stroke-width="2" />
+    <line x1="206" y1="468" x2="394" y2="468" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" />
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="NIFFY Regular-Fit Crew Tee">
+  <defs>
+    <linearGradient id="teeBlack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252527" />
+      <stop offset="55%" stop-color="#19191b" />
+      <stop offset="100%" stop-color="#111113" />
+    </linearGradient>
+    <linearGradient id="teeFold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+      <stop offset="50%" stop-color="rgba(255,255,255,0.06)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.18)" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#f4f4f2" />
+  <g filter="url(#softShadow)">
+    <!-- Tee Body & Regular-Fit Sleeves -->
+    <path d="M236 108 Q300 132 364 108 L412 122 L492 214 L436 254 L398 210 L398 486 L202 486 L202 210 L164 254 L108 214 L188 122 Z" fill="url(#teeBlack)" />
+    <!-- Subtle Studio Drape Shading -->
+    <path d="M236 108 Q300 132 364 108 L412 122 L398 486 L202 486 L188 122 Z" fill="url(#teeFold)" />
+    <!-- Inner Back Neck & Ribbed Collar -->
+    <path d="M236 108 Q300 144 364 108 Q300 124 236 108 Z" fill="#0d0d0e" />
+    <path d="M234 108 Q300 150 366 108" fill="none" stroke="#2d2d30" stroke-width="10" stroke-linecap="round" />
+    <path d="M236 108 Q300 146 364 108" fill="none" stroke="#18181a" stroke-width="4" stroke-linecap="round" />
+    <!-- Subtle Woven NIFFY Neck Tag -->
+    <rect x="282" y="122" width="36" height="12" rx="2" fill="#2c2c2f" />
+    <text x="300" y="131" text-anchor="middle" font-family="sans-serif" font-size="6.5" font-weight="700" letter-spacing="1.6" fill="#d8d8d5">NIFFY</text>
+    <!-- Twin-needle Hem & Sleeve Stitching -->
+    <line x1="204" y1="472" x2="396" y2="472" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <line x1="115" y1="208" x2="168" y2="246" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <line x1="485" y1="208" x2="432" y2="246" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" stroke-dasharray="4 3" />
+  </g>
+</svg>

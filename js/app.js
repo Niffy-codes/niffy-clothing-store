@@ -55,8 +55,8 @@ const state = {
   modalColor: '',
 };
 
-let catalogProducts = typeof PRODUCTS !== 'undefined' ? [...PRODUCTS] : [];
-let catalogCategories = typeof CATEGORIES !== 'undefined' ? [...CATEGORIES] : [];
+let catalogProducts = [];
+let catalogCategories = [];
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -116,7 +116,7 @@ function formatUSD(amount) {
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initHeroCarousel();
-  renderCategories();
+  showCatalogLoading();
   initCatalogControls();
   initModal();
   initCartDrawer();
@@ -125,6 +125,13 @@ document.addEventListener('DOMContentLoaded', () => {
   renderCart();
   loadProducts();
 });
+
+function showCatalogLoading() {
+  const grid = document.getElementById('categories-grid');
+  if (grid) grid.innerHTML = '<p class="catalog-loading">Loading categories...</p>';
+  const productGrid = document.getElementById('product-grid') || document.getElementById('products-grid');
+  if (productGrid) productGrid.innerHTML = '<p class="catalog-loading">Loading products...</p>';
+}
 
 async function loadProducts() {
   const fallbackProducts = typeof PRODUCTS !== 'undefined' ? PRODUCTS : [];
